@@ -1,7 +1,7 @@
----
+	---
 # Display name
 
-Title: <a href='https://guykap12.github.io/' target="_blank" rel="noopener noreferrer">Guy Kaplan</a>
+Title: <a href='https://guykap12.github.io/' target="_blank" rel="noopener noreferrer">Guy Kaplan</a> (co-advised with <a href="https://swabhs.com/" target="_blank" rel="noopener noreferrer"> Swabha Swayamdipta </a>)
 # Username (this should match the folder name)
 authors:
 - guy_kaplan
